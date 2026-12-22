@@ -1,0 +1,22 @@
+# secrets: real keys and logins live only in backend/.env
+.env
+.env.*
+!.env.example
+
+# local database (contains user accounts)
+*.db
+*.sqlite
+*.sqlite3
+
+# dependencies and build output
+node_modules/
+.next/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# editor and tool folders
+.claude/
+.vscode/
+*.log
